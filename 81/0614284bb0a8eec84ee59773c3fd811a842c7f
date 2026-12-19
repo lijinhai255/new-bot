@@ -1,0 +1,57 @@
+electron/modelServices.test.ts
+  s_83e4273c5ddcfd::t_fc68d3bdc24f41 13-17,246-261
+electron/modelServices.ts
+  s_83e4273c5ddcfd::t_c20157f37c558f 7,11,89,134-138,201
+harness/codexLive.test.ts
+  s_83e4273c5ddcfd::t_41dbd6d75fb039 1-19
+harness/codexModel.test.ts
+  s_83e4273c5ddcfd::t_ad7b6ba0fff68c 1-33
+harness/codexModel.ts
+  s_83e4273c5ddcfd::t_560b4668dd4a2a 1-206
+shared/modelServices.ts
+  s_83e4273c5ddcfd::t_ba72fb104d787e 4,6-7,33,42-50,220,244-247
+shared/strings/en/models.ts
+  s_83e4273c5ddcfd::t_7d6b2b22b9a7ff 35-39,76-77
+shared/strings/en/onboarding.ts
+  s_83e4273c5ddcfd::t_396012e03b08bd 49-50
+shared/strings/zh/models.ts
+  s_83e4273c5ddcfd::t_4942d0b3d04efa 33-36,71-72
+shared/strings/zh/onboarding.ts
+  s_83e4273c5ddcfd::t_cf8ba46e2e37b6 44-45
+src/App.test.tsx
+  s_83e4273c5ddcfd::t_4ee3dfe41e6d9d 452,456
+src/App.tsx
+  s_83e4273c5ddcfd::t_545082a425d0b1 419
+src/onboarding/ModelStep.tsx
+  s_83e4273c5ddcfd::t_282694c7e47b9e 16,30-31,34,48,50,52-62,98
+src/onboarding/Onboarding.test.tsx
+  s_83e4273c5ddcfd::t_7a7dabcf7e5f93 20,128-138
+src/onboarding/Onboarding.tsx
+  s_83e4273c5ddcfd::t_1a976a087ce994 46
+src/settings/AccountForm.tsx
+  s_83e4273c5ddcfd::t_6deb04011b4f18 64-69,126,129-130,199
+src/settings/ModelSettings.test.tsx
+  s_83e4273c5ddcfd::t_c0710ce39ad515 182,184-185
+src/settings/ModelSettings.tsx
+  s_83e4273c5ddcfd::t_804c5f67113128 37
+src/settings/ServiceList.tsx
+  s_83e4273c5ddcfd::t_8c71f08f9f2d39 95-96,98
+src/settings/useSettings.ts
+  s_83e4273c5ddcfd::t_187f1ce9b3dbe9 52-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "810614284bb0a8eec84ee59773c3fd811a842c7f",
+  "prompts": {},
+  "sessions": {
+    "s_83e4273c5ddcfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a28c06-031d-7e31-af0d-cb2db5da1dad",
+        "model": "unknown"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
